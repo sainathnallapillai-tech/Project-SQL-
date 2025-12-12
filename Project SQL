@@ -1,0 +1,48 @@
+SQL Analysis Project
+
+This project contains a collection of SQL queries designed to analyze different aspects of a video rental database, including customer activity, payments, film details, inventory, and store performance. The goal is to explore the data using conditional logic, joins, grouping, and filtering to extract meaningful business insights.
+
+Key Analyses Performed
+1. Customer Status & Store Activity
+
+Used CASE statements to classify customers based on store ID and active status, helping identify active vs. inactive customers across stores.
+
+2. Payment Insights
+
+Retrieved payment details for specific customers, filtered by amount thresholds and payment dates to evaluate spending behavior.
+
+3. Targeted Customer Payments
+
+Queried payment records for selected customer IDs to compare rental and payment trends across groups.
+
+4. Film Features Exploration
+
+Searched for films containing special features such as “Behind the Scenes” to analyze content distribution.
+
+5. Rental Duration Breakdown
+
+Grouped films by rental duration to understand how long movies are typically rented.
+
+6. Replacement Cost & Rental Rate
+
+Calculated average rental rates grouped by replacement cost to assess pricing relationships.
+
+7. Customer Rental Frequency
+
+Identified customers with fewer than 15 rentals to analyze engagement levels.
+
+8. Film Length & Pricing
+
+Sorted films by length to understand how runtime correlates with rental rates.
+
+9. Store-Level Customer Activity
+
+Summarized active and inactive customers per store to support operational decision-making.
+
+10. Inventory & Film Details
+
+Joined film and inventory data to view store inventories with film descriptions.
+
+11. Film & Actor Mapping
+
+Used LEFT JOIN to list all films alongside their associated actors.
